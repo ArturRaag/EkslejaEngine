@@ -1,1 +1,1 @@
-Lets begin!
+Let us begin!
