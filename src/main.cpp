@@ -36,6 +36,9 @@ unsigned int make_module(const std::string& filepath, unsigned int module_type){
     std::string line;
 
     file.open(filepath);
+
+    
+
     while (std::getline(file, line)){
         bufferedLines << line << "\n";
     }
@@ -82,8 +85,8 @@ int main(){
     TriangleMesh* triangle = new TriangleMesh();
 
     unsigned int shader = make_shader(
-        "../src/shaders/vertex.txt",
-        "../src/shaders/fragment.txt"
+        "src/shaders/vertex.txt",
+        "src/shaders/fragment.txt"
     );
 
 
@@ -93,7 +96,7 @@ int main(){
 
         glUseProgram(shader);
         triangle->draw();
-
+        
         glfwSwapBuffers(window);
     }
 
