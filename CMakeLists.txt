@@ -7,6 +7,8 @@ add_executable(eksleja_engine
     src/config.h 
     src/main.cpp 
     src/glad.c
+    src/triangle_mesh.cpp
+    src/triangle_mesh.h
     )
 target_include_directories(eksleja_engine PRIVATE dependencies)
 
